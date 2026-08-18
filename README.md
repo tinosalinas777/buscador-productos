@@ -42,4 +42,3 @@ publicación.
 
 No usa API key ni credenciales de Mercado Libre — son todos endpoints
 públicos, sin autenticación.
-"# buscador-productos" 
